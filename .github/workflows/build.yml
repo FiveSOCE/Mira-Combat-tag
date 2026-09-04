@@ -1,0 +1,50 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10'
+
+      - name: Build
+        run: gradle clean build --stacktrace
+
+      - name: Upload plugin jar
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: MiraCombatTag-0.1.0
+          path: build/libs/MiraCombatTag-0.1.0.jar
+          if-no-files-found: error
+
+      - name: Publish v0.1.0 release if missing
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view v0.1.0 >/dev/null 2>&1; then
+            gh release create v0.1.0 \
+              build/libs/MiraCombatTag-0.1.0.jar \
+              --target "${{ github.sha }}" \
+              --title "MiraCombatTag v0.1.0" \
+              --notes "Initial release: 10-second rolling PvP combat tags for both players, SafeZone immunity through MiraFactions, complete command lockdown with configurable feedback, immediate MiraFly personal/faction flight shutdown, Core API/module/audit integration and typed combat-tag lifecycle events."
+          fi
