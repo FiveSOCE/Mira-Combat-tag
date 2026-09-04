@@ -1,0 +1,13 @@
+name: MiraCombatTag
+version: 0.1.0
+main: com.mira.combattag.MiraCombatTagPlugin
+api-version: '1.21'
+authors: [FiveS]
+description: Rolling PvP combat tags, command lockdown and MiraFly shutdown for the Mira ecosystem.
+depend: [MiraCore, MiraFactions]
+softdepend: [MiraFly]
+
+permissions:
+  miracombattag.bypass.commands:
+    description: Allows commands while combat tagged.
+    default: op
