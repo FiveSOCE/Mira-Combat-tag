@@ -1,0 +1,16 @@
+# A PvP hit keeps both the attacker and victim in combat for this many seconds.
+# Any new qualifying PvP damage refreshes both players back to the full duration.
+tag-duration-seconds: 10
+
+commands:
+  # Empty by default: normal players cannot use any commands while tagged.
+  # Add bare command roots such as "msg" or "help" only if you intentionally want exceptions.
+  allowed-while-tagged: []
+
+messages:
+  enter: "&cYou are now in combat with &f%opponent%&c for &f%seconds%s&c."
+  # Leave blank to avoid chat spam on every repeated hit.
+  refresh: ""
+  command-blocked: "&cYou cannot use commands while in combat. &7%seconds%s remaining."
+  fly-disabled: "&cFlight was disabled because you entered combat."
+  expired: "&aYou are no longer in combat."
