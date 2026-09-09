@@ -1,12 +1,14 @@
 # MiraCombatTag
 
-MiraCombatTag is the PvP combat-state authority for the Mira Paper server suite. It applies a rolling combat tag whenever one player successfully damages another player, blocks commands during that tag, disables MiraFly flight immediately and ignores combat tagging inside MiraFactions SafeZones.
-
 ## Download
 
-[**Download MiraCombatTag v0.1.0**](https://github.com/FiveSOCE/Mira-Combat-tag/releases/download/v0.1.1/MiraCombatTag-0.1.1.jar)
+**Latest compatibility release: v0.1.1**
 
-[View All Releases](https://github.com/FiveSOCE/Mira-Combat-tag/releases)
+[**Download MiraCombatTag-0.1.1.jar**](https://github.com/FiveSOCE/Mira-Combat-tag/releases/download/v0.1.1/MiraCombatTag-0.1.1.jar)
+
+[View all releases](https://github.com/FiveSOCE/Mira-Combat-tag/releases)
+
+MiraCombatTag is the PvP combat-state authority for the Mira Paper server suite. It applies a rolling combat tag whenever one player successfully damages another player, blocks commands during that tag, disables MiraFly flight immediately and ignores combat tagging inside MiraFactions SafeZones.
 
 ## Requirements / Dependencies
 
