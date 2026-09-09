@@ -4,7 +4,7 @@ MiraCombatTag is the PvP combat-state authority for the Mira Paper server suite.
 
 ## Download
 
-[**Download MiraCombatTag v0.1.0**](https://github.com/FiveSOCE/Mira-Combat-tag/releases/download/v0.1.0/MiraCombatTag-0.1.0.jar)
+[**Download MiraCombatTag v0.1.0**](https://github.com/FiveSOCE/Mira-Combat-tag/releases/download/v0.1.1/MiraCombatTag-0.1.1.jar)
 
 [View All Releases](https://github.com/FiveSOCE/Mira-Combat-tag/releases)
 
