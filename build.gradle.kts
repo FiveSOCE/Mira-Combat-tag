@@ -81,5 +81,5 @@ tasks.withType<JavaCompile>().configureEach {
 }
 
 tasks.jar {
-    archiveFileName.set("MiraCombatTag-${project.version}.jar")
+    archiveFileName.set("MiraCombattag_1.18.2.jar")
 }
