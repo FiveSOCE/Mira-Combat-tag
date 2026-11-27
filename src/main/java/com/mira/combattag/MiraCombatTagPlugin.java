@@ -78,7 +78,7 @@ public final class MiraCombatTagPlugin extends JavaPlugin implements Listener {
         maintenanceTask = getServer().getScheduler().runTaskTimer(
                 this, service::maintenance, 1L, 5L);
 
-        getLogger().info("MiraCombatTag v" + getPluginMeta().getVersion() + " enabled.");
+        getLogger().info("MiraCombatTag v" + getDescription().getVersion() + " enabled.");
     }
 
     @Override
