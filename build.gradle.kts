@@ -15,13 +15,13 @@ val miraCoreVersion = "0.6.1-1.18.2"
 val miraCoreSha256 = "91a1aacad3f1249877afdd5381d83998c33251bf08a30711f2a15c580feaee39"
 val miraCoreJar = layout.projectDirectory.file("libs/MiraCore_1.18.2.jar").asFile
 
-val miraFactionsVersion = "0.2.8"
-val miraFactionsSha256 = "9e3ad2bc26c25c279cb3f457157f5548c6a7292d9dfef7210b104ac85237b9e7"
-val miraFactionsJar = layout.projectDirectory.file("libs/MiraFactions-$miraFactionsVersion.jar").asFile
+val miraFactionsVersion = "0.2.33-1.18.2"
+val miraFactionsSha256 = "f51f8af54dc2a8d18b9f6e7e1bf3a172758639db5d94bc0c010a9974d16569f9"
+val miraFactionsJar = layout.projectDirectory.file("libs/MiraFactions_1.18.2.jar").asFile
 
-val miraFlyVersion = "0.1.2"
-val miraFlySha256 = "4d237635990e966163433e792cca2fd5794c604503e7b685893c16c8f59e2a70"
-val miraFlyJar = layout.projectDirectory.file("libs/MiraFly-$miraFlyVersion.jar").asFile
+val miraFlyVersion = "0.1.2-1.18.2"
+val miraFlySha256 = "c118e091ab5a63f8e41c21991b0f12bf1100484a5655850fbba395b2bdd118b7"
+val miraFlyJar = layout.projectDirectory.file("libs/MiraFly_1.18.2.jar").asFile
 
 fun sha256(file: File): String {
     val digest = MessageDigest.getInstance("SHA-256")
@@ -47,12 +47,12 @@ val downloadMiraDependencies by tasks.registering {
             miraCoreSha256
         )
         downloadVerified(
-            "https://github.com/FiveSOCE/Mira-Factions/releases/download/v$miraFactionsVersion/MiraFactions-$miraFactionsVersion.jar",
+            "https://github.com/FiveSOCE/Mira-Factions/releases/download/dev-1.18.2/MiraFactions_1.18.2.jar",
             miraFactionsJar,
             miraFactionsSha256
         )
         downloadVerified(
-            "https://github.com/FiveSOCE/Mira-Fly/releases/download/v$miraFlyVersion/MiraFly-$miraFlyVersion.jar",
+            "https://github.com/FiveSOCE/Mira-Fly/releases/download/dev-1.18.2/MiraFly_1.18.2.jar",
             miraFlyJar,
             miraFlySha256
         )
