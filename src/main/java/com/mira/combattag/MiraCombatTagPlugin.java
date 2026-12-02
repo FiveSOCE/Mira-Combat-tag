@@ -34,7 +34,7 @@ import java.time.Duration;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
-public final class MiraCombatTagPlugin extends JavaPlugin implements Listener {
+public class MiraCombatTagPlugin extends JavaPlugin implements Listener {
     private MiraCore core;
     private MiraFactionsApi factions;
     private MiraFlyApi fly;
@@ -78,7 +78,7 @@ public final class MiraCombatTagPlugin extends JavaPlugin implements Listener {
         maintenanceTask = getServer().getScheduler().runTaskTimer(
                 this, service::maintenance, 1L, 5L);
 
-        getLogger().info("MiraCombatTag v" + getPluginMeta().getVersion() + " enabled.");
+        getLogger().info("ValkyriaCombatTag v" + getPluginMeta().getVersion() + " enabled.");
     }
 
     @Override

@@ -1,9 +1,10 @@
-name: MiraCombatTag
+name: ValkyriaCombatTag
+provides: [MiraCombatTag]
 version: 0.1.1
-main: com.mira.combattag.MiraCombatTagPlugin
+main: com.valkyria.combattag.ValkyriaCombatTagPlugin
 api-version: '1.21'
 authors: [FiveS]
-description: Rolling PvP combat tags, command lockdown and MiraFly shutdown for the Mira ecosystem.
+description: Rolling PvP combat tags, command lockdown and MiraFly shutdown for the Valkyria ecosystem.
 depend: [MiraCore, MiraFactions]
 softdepend: [MiraFly]
 
@@ -11,3 +12,8 @@ permissions:
   miracombattag.bypass.commands:
     description: Allows commands while combat tagged.
     default: op
+
+  valkyriacombattag.bypass.commands:
+    default: false
+    children:
+      miracombattag.bypass.commands: true
